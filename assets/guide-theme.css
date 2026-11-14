@@ -1,7 +1,7 @@
 /* Shared homepage identity for the Guide, stories, author and legal pages. */
 @font-face {
   font-family: "DM Sans Home";
-  src: url("/assets/fonts/dm-sans-latin.woff2") format("woff2");
+  src: url("/assets/fonts/dm-sans-latin-400-700.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
