@@ -92,7 +92,7 @@
 }
 .review-guest-details { flex: 1; min-width: 0; }
 #reviews .review-guest h3 { margin: 0 0 2px; line-height: 1.3; }
-.review-country { display: block; color: #68707c; font-size: 12px; line-height: 1.4; }
+.review-country { display: block; color: #59616b; font-size: 12px; line-height: 1.4; }
 .review-score { width: 36px; height: 36px; font-size: 16px; }
 #reviews .review-quote { flex: 1; margin: 14px 0; padding: 0; border: 0; }
 #reviews .review-quote p { margin: 0; line-height: 1.65; }
@@ -111,7 +111,7 @@
 }
 #reviews .review-source:hover { text-decoration: underline; text-underline-offset: 3px; }
 .review-source img { display: block; width: 24px; height: 24px; flex: 0 0 auto; }
-.review-source time { margin-left: auto; color: #68707c; font-size: 11px; font-weight: 400; }
+.review-source time { margin-left: auto; color: #59616b; font-size: 11px; font-weight: 400; }
 #reviews .review-selection-note { margin: 14px 0 0; font-size: 12px; line-height: 1.5; text-align: center; }
 .review-controls {
   display: flex;
