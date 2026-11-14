@@ -384,9 +384,6 @@
 body.guide-index-page {
   margin: 0;
   color: var(--site-text);
-  background:
-    radial-gradient(circle at top left, rgba(196, 154, 83, .12), transparent 24rem),
-    linear-gradient(180deg, #fcf8f2 0%, var(--site-bg) 100%);
   font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   line-height: 1.55;
 }
@@ -523,9 +520,7 @@ body.article-page {
 .article-page main .figure.portrait img,
 .article-page main .figure-portrait img,
 .article-page main .final-image img {
-  width: 100%;
   height: 100%;
-  object-fit: contain;
 }
 
 /* Journal portraits fill their white frame without cropping. */

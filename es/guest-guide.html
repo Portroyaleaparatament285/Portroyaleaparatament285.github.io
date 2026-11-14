@@ -141,12 +141,9 @@ a:hover { text-decoration: underline; }
 .guest-hero {
   position: relative;
   overflow: hidden;
-  min-height: 52vh;
-  margin-top: 20px;
   padding: 46px 34px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   color: #fff;
   border: 1px solid var(--line);
   border-radius: 32px;
@@ -155,7 +152,6 @@ a:hover { text-decoration: underline; }
     linear-gradient(90deg, rgba(15,20,24,.72) 0%, rgba(15,20,24,.48) 48%, rgba(15,20,24,.18) 100%),
     url("/hero.jpg");
   background-size: cover;
-  background-position: center 62%;
 }
 .guest-hero h1 {
   margin: 0 0 10px;
@@ -335,8 +331,8 @@ li { margin-bottom: 8px; }
 
 @media (max-width: 640px) {
   .wrap { padding-left: 12px; padding-right: 12px; }
-  .guest-hero { min-height:46vh; margin-top:0; padding:36px 22px; background-position:center 56%; }
-  .guest-hero h1 { font-size: clamp(38px, 11vw, 56px); max-width: 11ch; }
+  .guest-hero { margin-top:0; padding:36px 22px; }
+  .guest-hero h1 { font-size: clamp(38px, 11vw, 56px); }
   .section, .card, .quick-card, #restaurants .span-6 { padding: 16px; border-radius: 16px; }
   h2, h3 { line-height: 1.25; }
   p, li { line-height: 1.5; }
@@ -378,16 +374,12 @@ li { margin-bottom: 8px; }
 
 .guest-hero{
   margin-top:0!important;
-  min-height:64vh!important;
-  padding-top:140px!important;
   padding-bottom:56px!important;
   background-position:center 62%!important;
 }
 
 @media (max-width:1020px){
   .guest-hero{
-    min-height:58vh!important;
-    padding-top:152px!important;
     padding-bottom:46px!important;
     background-position:center 58%!important;
   }
@@ -395,9 +387,6 @@ li { margin-bottom: 8px; }
 
 @media (max-width:640px){
   .guest-hero{
-    min-height:56vh!important;
-    padding-top:164px!important;
-    padding-bottom:38px!important;
     background-position:center 56%!important;
   }
 }
@@ -529,9 +518,7 @@ li { margin-bottom: 8px; }
   }
 
   #readerTopBar .brand{
-    width:auto!important;
     max-width:100%!important;
-    margin:0 auto!important;
     gap:12px!important;
   }
 
@@ -660,18 +647,11 @@ li { margin-bottom: 8px; }
 
 @media (max-width: 640px) {
   .guest-hero {
-    padding-top: 104px !important;
     padding-bottom: 34px !important;
   }
 
   .guest-hero h1 {
     margin-bottom: 22px !important;
-  }
-}
-
-@media (max-width: 380px) {
-  .guest-hero {
-    padding-top: 102px !important;
   }
 }
 /* Codex: place guest hero subtitle at bottom */
