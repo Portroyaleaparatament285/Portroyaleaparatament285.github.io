@@ -2487,7 +2487,10 @@ Check dates
 
   function scheduleBarsAppearance() {
     clearTimeout(scrollStopTimer);
-    scrollStopTimer = setTimeout(showBars, 1000);
+    scrollStopTimer = setTimeout(function () {
+      scrollStopTimer = null;
+      showBars();
+    }, 1000);
   }
 
   function onScroll() {
@@ -2499,8 +2502,12 @@ Check dates
     scheduleBarsAppearance();
   }
 
-  function wakeBars() {
+  function wakeBars(event) {
+    // Browser chrome can resize the mobile viewport while a scroll is still settling.
+    const keyboardFocus = event && event.type === 'keydown' && event.key === 'Tab';
+    if (isMobileNav() && scrollStopTimer !== null && !keyboardFocus) return;
     clearTimeout(scrollStopTimer);
+    scrollStopTimer = null;
     showBars();
   }
 
@@ -2510,14 +2517,13 @@ Check dates
     if (topTarget) {
       topTarget.style.animation = 'none';
       topTarget.dataset.introDone = 'true';
-      topTarget.classList.remove('reader-hidden-top');
       topTarget.style.opacity = '1';
       topTarget.style.transform = 'translateY(0)';
     }
     if (languageTarget) {
       languageTarget.classList.remove('lang-intro-pending');
     }
-    showBars();
+    wakeBars();
   }
 
   if (topTarget) {
@@ -2533,22 +2539,26 @@ Check dates
   }
 
   window.addEventListener('scroll', onScroll, { passive: true });
-  ['touchstart', 'mousemove', 'keydown', 'resize'].forEach(function (eventName) {
+  window.addEventListener('touchstart', function () {
+    if (isMobileNav()) scheduleBarsAppearance();
+    else wakeBars();
+  }, { passive: true });
+  ['mousemove', 'keydown', 'resize'].forEach(function (eventName) {
     window.addEventListener(eventName, wakeBars, { passive: true });
   });
-  ['touchend', 'pointerup', 'scrollend'].forEach(function (eventName) {
+  ['touchend', 'touchcancel', 'pointerup', 'scrollend'].forEach(function (eventName) {
     window.addEventListener(eventName, scheduleBarsAppearance, { passive: true });
   });
 
   document.addEventListener('DOMContentLoaded', function () {
     if (!topTarget) finishIntro();
-    showBars();
+    wakeBars();
   });
   window.addEventListener('load', function () {
     if (topTarget && getComputedStyle(topTarget).animationName === 'none') {
       finishIntro();
     } else {
-      showBars();
+      wakeBars();
     }
   });
 })();

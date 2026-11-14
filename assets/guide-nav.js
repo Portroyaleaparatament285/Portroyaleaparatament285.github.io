@@ -44,7 +44,10 @@
 
   function scheduleTopBarAppearance() {
     window.clearTimeout(scrollStopTimer);
-    scrollStopTimer = window.setTimeout(showTopBar, reappearanceDelay);
+    scrollStopTimer = window.setTimeout(function () {
+      scrollStopTimer = null;
+      showTopBar();
+    }, reappearanceDelay);
   }
 
   function handleScroll() {
@@ -56,18 +59,26 @@
     scheduleTopBarAppearance();
   }
 
-  function wakeTopBar() {
+  function wakeTopBar(event) {
+    const keyboardFocus = event && event.type === 'keydown' && event.key === 'Tab';
+    if (useHomepageMotion && window.matchMedia('(max-width: 1020px)').matches &&
+        scrollStopTimer !== null && !keyboardFocus) return;
     window.clearTimeout(scrollStopTimer);
+    scrollStopTimer = null;
     showTopBar();
   }
 
   topBar.classList.add('reader-auto-hide-target');
   window.addEventListener('scroll', handleScroll, { passive: true });
   if (useHomepageMotion) {
-    ['touchstart', 'mousemove', 'keydown', 'resize'].forEach(function (eventName) {
+    window.addEventListener('touchstart', function () {
+      if (window.matchMedia('(max-width: 1020px)').matches) scheduleTopBarAppearance();
+      else wakeTopBar();
+    }, { passive: true });
+    ['mousemove', 'keydown', 'resize'].forEach(function (eventName) {
       window.addEventListener(eventName, wakeTopBar, { passive: true });
     });
-    ['touchend', 'pointerup', 'scrollend'].forEach(function (eventName) {
+    ['touchend', 'touchcancel', 'pointerup', 'scrollend'].forEach(function (eventName) {
       window.addEventListener(eventName, scheduleTopBarAppearance, { passive: true });
     });
   } else {
