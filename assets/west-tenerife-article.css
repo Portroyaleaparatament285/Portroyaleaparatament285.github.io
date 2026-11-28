@@ -81,14 +81,16 @@
 .west-tenerife-page .article-skip-link:focus { top: 16px; }
 @media (min-width: 701px) {
   .west-tenerife-page .story-hero { align-items: flex-start; }
+  .west-tenerife-page .story-hero-media img { object-position: center bottom; }
   .west-tenerife-page.guide-theme #article-content .story-hero .story-hero-inner {
     padding-top: calc(var(--story-header-height) + clamp(16px, 2vh, 24px));
+    text-shadow: 0 1px 3px rgba(0, 0, 0, .75), 0 2px 10px rgba(0, 0, 0, .35);
   }
   .west-tenerife-page .story-title { margin: 10px 0 12px; }
   .west-tenerife-page .story-subtitle { max-width: 950px; }
   .west-tenerife-page .byline { margin-top: 12px; }
   .west-tenerife-page.article-page.guide-theme .story-hero::after {
-    background: linear-gradient(to bottom, rgba(8, 28, 47, .82) 0%, rgba(13, 43, 69, .62) 36%, rgba(8, 28, 47, .12) 68%, rgba(8, 28, 47, .06) 100%);
+    display: none;
   }
 }
 @media (max-width: 700px) {
