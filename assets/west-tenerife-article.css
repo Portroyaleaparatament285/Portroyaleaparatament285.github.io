@@ -101,19 +101,19 @@
   .west-tenerife-page .story-hero-details {
     display: block;
     position: absolute;
-    right: clamp(24px, 4vw, 76px);
+    right: clamp(20px, 1.5vw, 40px);
     bottom: clamp(24px, 4vh, 40px);
-    width: clamp(220px, 24vw, 360px);
+    width: clamp(420px, 30vw, 520px);
     text-align: right;
   }
-  .west-tenerife-page .story-subtitle { max-width: 950px; }
-  .west-tenerife-page .byline { margin-top: 12px; }
+  .west-tenerife-page .story-subtitle { max-width: 950px; text-wrap: balance; }
+  .west-tenerife-page .byline { margin-top: 12px; white-space: nowrap; }
   .west-tenerife-page .byline a { white-space: nowrap; }
   .west-tenerife-page.article-page.guide-theme .story-hero::after {
     display: none;
   }
 }
-@media (min-width: 701px) and (max-width: 1023px), (min-width: 701px) and (max-aspect-ratio: 6/5) {
+@media (min-width: 701px) and (max-width: 1359px), (min-width: 701px) and (max-aspect-ratio: 3/2) {
   .west-tenerife-page .story-hero {
     display: grid;
     grid-template-rows: minmax(86vh, auto) auto;
@@ -132,7 +132,7 @@
   .west-tenerife-page .story-hero-details {
     position: static;
     grid-area: 2 / 1;
-    width: min(780px, calc(100% - 40px));
+    width: min(520px, calc(100% - 40px));
     margin: 24px auto 28px;
     text-align: left;
     text-shadow: none;
