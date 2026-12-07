@@ -1,0 +1,115 @@
+/* Shared story covers on phones only. Desktop layouts keep their original styles. */
+@media (max-width: 700px) {
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    box-sizing: border-box;
+    min-height: 0;
+    height: auto;
+    padding: var(--story-header-height) 0 0;
+    background: var(--navy-deep) !important;
+  }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero)::before,
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero)::after {
+    display: none;
+  }
+  body.article-page.guide-theme #article-content :is(.story-hero-media, .story-mobile-media) {
+    display: block !important;
+    position: relative;
+    z-index: auto;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+  body.article-page.guide-theme #article-content :is(.story-hero-media, .story-mobile-media) img {
+    display: block;
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) :is(.hero-inner, .story-hero-inner) {
+    display: block;
+    position: relative;
+    width: calc(100% - 40px);
+    max-width: none;
+    margin: 0 auto;
+    padding: 26px 0 32px;
+    color: var(--paper);
+    text-align: left;
+    text-shadow: none;
+  }
+  body.article-page.guide-theme #article-content :is(.story-hero-heading, .story-hero-details) {
+    display: contents;
+  }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) :is(.kicker, .story-kicker) {
+    margin: 0;
+    padding: 0;
+    color: var(--gold-soft);
+    background: none;
+    border: 0;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: .12em;
+    opacity: 1;
+  }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) :is(.article-title, .story-title) {
+    max-width: 100%;
+    margin: 14px 0 20px;
+    color: var(--paper);
+    font-size: clamp(34px, 8.6vw, 48px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -.045em;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) :is(.subtitle, .story-subtitle) {
+    max-width: 100%;
+    margin: 0;
+    color: var(--paper);
+    font-size: 18px;
+    font-style: normal;
+    line-height: 1.6;
+  }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) .byline {
+    margin: 20px 0 0;
+    color: var(--paper);
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: normal;
+    opacity: 1;
+  }
+  body.article-page.guide-theme #article-content .story-mobile-byline { display: block !important; }
+  body.article-page.guide-theme #article-content :is(.hero, .story-hero) .byline a {
+    color: inherit;
+    text-underline-offset: 4px;
+  }
+  /* The portrait covers keep their landmarks in frame without a full-screen photo. */
+  body.africa-occidentul-page.guide-theme #article-content .story-hero-media img {
+    height: clamp(360px, 110vw, 480px);
+    object-fit: cover;
+    object-position: 50% 43%;
+  }
+  body.la-recova-page.guide-theme #article-content .story-mobile-media img {
+    height: clamp(400px, 123vw, max(480px, 85vw));
+    object-fit: cover;
+    object-position: 50% 35%;
+  }
+  /* Keep the established awning framing instead of stretching its tall source. */
+  body.cose-nostre-page.guide-theme #article-content .story-mobile-media { aspect-ratio: 4 / 3; }
+  body.cose-nostre-page.guide-theme #article-content .story-mobile-media img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 74%;
+  }
+}

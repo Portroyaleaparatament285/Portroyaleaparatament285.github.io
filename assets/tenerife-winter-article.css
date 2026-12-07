@@ -1,0 +1,138 @@
+/* Winter story only. Navigation, typography and identity use the existing guide theme. */
+.winter-tenerife-page * { box-sizing: border-box; }
+.winter-tenerife-page #article-content { margin: 0; padding: 0; }
+.winter-tenerife-page .story-hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: 86vh;
+  min-height: 86svh;
+  isolation: isolate;
+}
+.winter-tenerife-page .story-hero-media {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  display: block;
+}
+.winter-tenerife-page .story-hero-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.winter-tenerife-page .story-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+.winter-tenerife-page .story-hero-inner {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding-bottom: clamp(32px, 6vh, 64px);
+}
+.winter-tenerife-page .story-title { max-width: 920px; margin: 16px 0 24px; }
+.winter-tenerife-page .story-season { white-space: nowrap; }
+.winter-tenerife-page .story-subtitle { max-width: 780px; margin: 0; }
+.winter-tenerife-page .byline { margin-top: 24px; }
+.winter-tenerife-page .byline a { color: inherit; text-underline-offset: 4px; }
+.winter-tenerife-page .story-body {
+  width: min(780px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+.winter-tenerife-page .story-body p { margin: 0 0 1.45em; }
+.winter-tenerife-page .story-body h2 { margin: 2.2em 0 .8em; }
+.winter-tenerife-page .story-body h3 { margin: 1.8em 0 .7em; }
+.winter-tenerife-page .story-body a { text-underline-offset: 4px; }
+.winter-tenerife-page .figure { width: 100%; margin: 44px auto; }
+.winter-tenerife-page .figure picture,
+.winter-tenerife-page .figure img { display: block; width: 100%; height: auto; }
+.winter-tenerife-page .figure figcaption { margin-top: 14px; text-align: center; }
+.winter-tenerife-page .story-portrait { width: min(430px, 100%); }
+.winter-tenerife-page .story-christmas-photo { width: min(360px, 100%); }
+/* Photo 05: retain all 709 × 1210 photographic pixels, hiding only its two 163px black bands. */
+.winter-tenerife-page .story-christmas-photo picture {
+  position: relative;
+  aspect-ratio: 709 / 1210;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: var(--guide-shadow);
+}
+.winter-tenerife-page.guide-theme #article-content .story-christmas-photo img {
+  position: absolute;
+  top: calc(-100% * 163 / 1210);
+  left: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.winter-tenerife-page .winter-activities { padding-left: 1.3em; margin: 0 0 1.5em; }
+.winter-tenerife-page .winter-activities li { padding-left: 4px; margin-bottom: .65em; }
+.winter-tenerife-page .climate-table-scroll {
+  max-width: 100%;
+  margin: 28px 0;
+  overflow-x: auto;
+  border: 1px solid var(--site-line);
+  border-radius: 14px;
+  background: var(--site-bg);
+}
+.winter-tenerife-page .climate-table-scroll:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.winter-tenerife-page .climate-table { width: 100%; min-width: 440px; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.winter-tenerife-page .climate-table caption { padding: 16px 14px; text-align: left; color: var(--site-muted); font-size: 14px; }
+.winter-tenerife-page .climate-table th,
+.winter-tenerife-page .climate-table td { padding: 14px 12px; text-align: left; border-top: 1px solid var(--site-line); }
+.winter-tenerife-page .climate-table thead th { color: var(--navy-deep); font-size: 14px; font-weight: 600; }
+.winter-tenerife-page .climate-table tbody th { color: var(--navy-deep); font-weight: 500; }
+.winter-tenerife-page .signature { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--site-line); }
+.winter-tenerife-page .signature p { margin: 0 0 10px; }
+.winter-tenerife-page .signature-author strong { display: block; margin-bottom: 6px; font-size: 18px; font-weight: 600; }
+.winter-tenerife-page .signature-author a { color: inherit; font: inherit; text-decoration: none; }
+.winter-tenerife-page .signature-author em { display: block; font-size: 17px; }
+.winter-tenerife-page .signature .credit { margin-top: 18px; color: var(--site-muted); font-size: 14px; }
+.winter-tenerife-page .climate-source { margin-top: 28px !important; color: var(--site-muted); font-size: 14px; line-height: 1.6; }
+.winter-tenerife-page .story-related,
+.winter-tenerife-page .story-resources { margin-top: 40px; padding-top: 10px; border-top: 1px solid var(--site-line); }
+.winter-tenerife-page .story-related h2,
+.winter-tenerife-page .story-resources h2 { margin-top: 22px; }
+.winter-tenerife-page .story-related ul,
+.winter-tenerife-page .story-resources ul { padding-left: 1.2em; font-size: 16px; }
+.winter-tenerife-page .story-related li,
+.winter-tenerife-page .story-resources li { margin-bottom: 12px; }
+.winter-tenerife-page .article-skip-link { position: absolute; z-index: 2000; top: -100px; left: 16px; padding: 10px 14px; color: var(--paper); background: var(--navy-deep); }
+.winter-tenerife-page .article-skip-link:focus { top: 16px; }
+@media (min-width: 701px) {
+  .winter-tenerife-page .story-hero { align-items: flex-start; }
+  .winter-tenerife-page.guide-theme #article-content .story-hero-inner {
+    padding-top: calc(var(--story-header-height) + clamp(40px, 5vh, 60px));
+    text-shadow: 0 1px 3px rgba(0, 0, 0, .75), 0 2px 10px rgba(0, 0, 0, .35);
+  }
+}
+@media (max-width: 700px) {
+  .winter-tenerife-page .story-hero {
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: var(--story-header-height);
+    background: var(--navy-deep);
+  }
+  .winter-tenerife-page .story-hero-media { position: relative; z-index: 0; inset: auto; }
+  .winter-tenerife-page .story-hero-media img { height: auto; object-fit: contain; }
+  .winter-tenerife-page.article-page.guide-theme .story-hero::after { display: none; }
+  .winter-tenerife-page.guide-theme #article-content .story-hero-inner { padding: 26px 0 32px; width: calc(100% - 40px); }
+  .winter-tenerife-page.guide-theme #article-content .story-title { font-size: clamp(34px, 8.6vw, 48px); line-height: 1.12; }
+  .winter-tenerife-page.guide-theme #article-content .story-subtitle { font-size: 18px; }
+  .winter-tenerife-page .story-title { margin: 14px 0 20px; }
+  .winter-tenerife-page .byline { margin-top: 20px; }
+  .winter-tenerife-page .story-body { padding: 34px 0 44px; }
+  .winter-tenerife-page .figure { margin: 34px auto; }
+}
+@media (max-width: 480px) {
+  .winter-tenerife-page .climate-table { min-width: 0; table-layout: fixed; font-size: 15px; }
+  .winter-tenerife-page .climate-table th,
+  .winter-tenerife-page .climate-table td { padding: 12px 6px; }
+  .winter-tenerife-page .climate-table thead th:first-child { width: 30%; }
+  .winter-tenerife-page .climate-table thead th:not(:first-child) { padding-inline: 0; }
+  .winter-tenerife-page .climate-table td:nth-child(2),
+  .winter-tenerife-page .climate-table td:nth-child(3) { padding-inline: 4px; white-space: nowrap; }
+}
