@@ -7,7 +7,7 @@
   var policyVersion = 1;
   var lifetime = 180 * 24 * 60 * 60 * 1000;
   var production = location.protocol === "https:" && location.hostname === "portroyale285.es";
-  var spanish = document.documentElement.lang === "es";
+  var spanish = /^es(?:-|$)/i.test(document.documentElement.lang);
   var started = false;
   var tag;
   var opener;

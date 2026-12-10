@@ -1,0 +1,110 @@
+{
+  "dataset": "NOAA OISST v2.1 monthly long-term mean sea-surface temperature",
+  "provider": "NOAA NCEI; climatology supplied by NOAA PSL, Boulder, Colorado, USA",
+  "reference_period": "1991-2020",
+  "units": "degrees Celsius",
+  "grid_resolution_degrees": 0.25,
+  "location": {
+    "latitude": 28.125,
+    "longitude": -16.875,
+    "description": "Offshore grid centre west-northwest of Los Cristianos, southern Tenerife",
+    "distance_from_Los_Cristianos_km": 17.6
+  },
+  "selection_method": "Nearest grid centre to 28.05 N, 16.71667 W that lies offshore in Natural Earth 1:10m Spain geometry and has all 30 valid years in every monthly climatology. No spatial interpolation or new temporal averaging was applied.",
+  "rounding": "Monthly NOAA climatology values rounded to one decimal place with ROUND_HALF_UP. The chart uses the displayed rounded values.",
+  "coverage": "Grid-based offshore estimates combining satellite and in-situ observations; not direct bathing-beach measurements or a forecast.",
+  "retrieved": "2026-12-10",
+  "dataset_url": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html",
+  "citation": "Huang et al. (2020), NOAA 0.25-degree Daily Optimum Interpolation Sea Surface Temperature (OISST), Version 2.1. NOAA National Centers for Environmental Information. https://doi.org/10.25921/RE9P-PT57. Subset: monthly climatology 1991-2020 at 28.125 N, 16.875 W, supplied by NOAA PSL. Accessed 2026-12-10.",
+  "license": {
+    "cost": 0,
+    "subscription_required": false,
+    "policy": "NOAA CDR data are non-proprietary, publicly available, and have no restrictions on use. Credit NOAA NCEI, the dataset authors and NOAA PSL; do not imply NOAA endorsement.",
+    "url": "https://psl.noaa.gov/disclaimer/",
+    "CDR_use_agreement_url": "https://www.ncei.noaa.gov/pub/data/sds/cdr/CDRs/Sea_Surface_Temperature_Optimum_Interpolation/UseAgreement_01B-09.pdf"
+  },
+  "source_subset": {
+    "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.mon.ltm.1991-2020.nc.ascii?sst%5B0:1:11%5D%5B471:1:473%5D%5B1372:1:1374%5D,valid_yr_count%5B0:1:11%5D%5B471:1:473%5D%5B1372:1:1374%5D",
+    "bytes": 3157,
+    "sha256": "a9ada419a3ece76c327871abc2d27a8d3b436de1ba8f117f4fc793698920a57f"
+  },
+  "source_metadata": {
+    "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.mon.ltm.1991-2020.nc.das",
+    "bytes": 3497,
+    "sha256": "124fcfefcf60dcf2d966b959cdf19de8514cbe0f3fa09c99ea08a6b072ae7d2e"
+  },
+  "months": [
+    {
+      "month": 1,
+      "source_mean_c": 19.904505,
+      "valid_years": 30,
+      "display_mean_c": "19.9"
+    },
+    {
+      "month": 2,
+      "source_mean_c": 19.273333,
+      "valid_years": 30,
+      "display_mean_c": "19.3"
+    },
+    {
+      "month": 3,
+      "source_mean_c": 19.126171,
+      "valid_years": 30,
+      "display_mean_c": "19.1"
+    },
+    {
+      "month": 4,
+      "source_mean_c": 19.47511,
+      "valid_years": 30,
+      "display_mean_c": "19.5"
+    },
+    {
+      "month": 5,
+      "source_mean_c": 20.313839,
+      "valid_years": 30,
+      "display_mean_c": "20.3"
+    },
+    {
+      "month": 6,
+      "source_mean_c": 21.528921,
+      "valid_years": 30,
+      "display_mean_c": "21.5"
+    },
+    {
+      "month": 7,
+      "source_mean_c": 22.314323,
+      "valid_years": 30,
+      "display_mean_c": "22.3"
+    },
+    {
+      "month": 8,
+      "source_mean_c": 23.180504,
+      "valid_years": 30,
+      "display_mean_c": "23.2"
+    },
+    {
+      "month": 9,
+      "source_mean_c": 23.803768,
+      "valid_years": 30,
+      "display_mean_c": "23.8"
+    },
+    {
+      "month": 10,
+      "source_mean_c": 23.619795,
+      "valid_years": 30,
+      "display_mean_c": "23.6"
+    },
+    {
+      "month": 11,
+      "source_mean_c": 22.3987,
+      "valid_years": 30,
+      "display_mean_c": "22.4"
+    },
+    {
+      "month": 12,
+      "source_mean_c": 21.037107,
+      "valid_years": 30,
+      "display_mean_c": "21.0"
+    }
+  ]
+}

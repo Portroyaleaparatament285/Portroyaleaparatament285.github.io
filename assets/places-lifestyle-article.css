@@ -1,0 +1,102 @@
+/* Places and lifestyle story only. Navigation, typography and identity use the existing guide theme. */
+.places-lifestyle-page * { box-sizing: border-box; }
+.places-lifestyle-page #article-content { margin: 0; padding: 0; }
+.places-lifestyle-page .story-hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: 86vh;
+  min-height: 86svh;
+  isolation: isolate;
+}
+.places-lifestyle-page .story-hero-media {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  display: block;
+}
+.places-lifestyle-page .story-hero-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+.places-lifestyle-page.guide-theme .story-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8, 28, 47, .62) 0%, rgba(13, 43, 69, .26) 46%, rgba(8, 28, 47, .06) 76%);
+}
+.places-lifestyle-page .story-hero-inner {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding-bottom: clamp(32px, 6vh, 64px);
+}
+.places-lifestyle-page .story-title { max-width: 920px; margin: 16px 0 24px; }
+.places-lifestyle-page .story-subtitle { max-width: 780px; margin: 0; }
+.places-lifestyle-page .byline { margin-top: 24px; }
+.places-lifestyle-page .byline a { color: inherit; text-underline-offset: 4px; }
+.places-lifestyle-page .story-body {
+  width: min(780px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+.places-lifestyle-page .story-body p { margin: 0 0 1.45em; }
+.places-lifestyle-page .story-body h2 { margin: 2.2em 0 .8em; }
+.places-lifestyle-page .story-body h3 { margin: 1.8em 0 .7em; }
+.places-lifestyle-page .story-body a { text-underline-offset: 4px; }
+.places-lifestyle-page .figure { width: 100%; margin: 44px auto; }
+.places-lifestyle-page .figure picture,
+.places-lifestyle-page .figure img { display: block; width: 100%; height: auto; }
+.places-lifestyle-page .figure figcaption { margin-top: 14px; text-align: center; }
+.places-lifestyle-page .story-portrait { width: min(430px, 100%); }
+.places-lifestyle-page .signature { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--site-line); }
+.places-lifestyle-page .signature p { margin: 0 0 10px; }
+.places-lifestyle-page .signature-author strong { display: block; margin-bottom: 6px; font-size: 18px; font-weight: 600; }
+.places-lifestyle-page .signature-author a { color: inherit; font: inherit; text-decoration: none; }
+.places-lifestyle-page .signature-author em { display: block; font-size: 17px; }
+.places-lifestyle-page .signature .credit { margin-top: 18px; color: var(--site-muted); font-size: 14px; }
+.places-lifestyle-page .story-related { margin-top: 40px; padding-top: 10px; border-top: 1px solid var(--site-line); }
+.places-lifestyle-page .story-related h2 { margin-top: 22px; }
+.places-lifestyle-page .story-related ul { padding-left: 1.2em; font-size: 16px; }
+.places-lifestyle-page .story-related li { margin-bottom: 12px; }
+.places-lifestyle-page .article-skip-link { position: absolute; z-index: 2000; top: -100px; left: 16px; padding: 10px 14px; color: var(--paper); background: var(--navy-deep); }
+.places-lifestyle-page .article-skip-link:focus { top: 16px; }
+@media (min-width: 701px) {
+  .places-lifestyle-page .story-hero { align-items: flex-start; }
+  .places-lifestyle-page.guide-theme #article-content .story-hero-inner {
+    padding-top: calc(var(--story-header-height) + clamp(40px, 5vh, 60px));
+    text-shadow: 0 1px 3px rgba(0, 0, 0, .75), 0 2px 10px rgba(0, 0, 0, .35);
+  }
+}
+@media (max-width: 700px) {
+  .places-lifestyle-page .story-hero {
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: var(--story-header-height);
+    background: var(--navy-deep);
+  }
+  .places-lifestyle-page .story-hero-media { position: relative; z-index: 0; inset: auto; }
+  .places-lifestyle-page .story-hero-media img { height: auto; object-fit: contain; }
+  .places-lifestyle-page.article-page.guide-theme .story-hero::after { display: none; }
+  .places-lifestyle-page.guide-theme #article-content .story-hero-inner { padding: 26px 0 32px; width: calc(100% - 40px); }
+  .places-lifestyle-page.guide-theme #article-content .story-title { font-size: clamp(34px, 8.6vw, 48px); line-height: 1.12; }
+  .places-lifestyle-page.guide-theme #article-content .story-subtitle { font-size: 18px; }
+  .places-lifestyle-page .story-title { margin: 14px 0 20px; }
+  .places-lifestyle-page .byline { margin-top: 20px; }
+  .places-lifestyle-page .story-body { padding: 34px 0 44px; }
+  .places-lifestyle-page .figure { margin: 34px auto; }
+}
+
+/* The three-column comparison retains readable columns on small screens. */
+.places-lifestyle-page .comparison-table-scroll { max-width:100%; overflow-x:auto; margin:28px 0; border:1px solid var(--site-line); border-radius:14px; background:var(--site-bg); }
+.places-lifestyle-page .comparison-table-scroll:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
+.places-lifestyle-page .comparison-table { width:100%; min-width:640px; border-collapse:collapse; font-size:16px; line-height:1.55; }
+.places-lifestyle-page .comparison-table th, .places-lifestyle-page .comparison-table td { padding:18px 16px; text-align:left; vertical-align:top; border-bottom:1px solid var(--site-line); }
+.places-lifestyle-page .comparison-table thead th { color:var(--paper); background:var(--navy-deep); font-weight:500; }
+.places-lifestyle-page .comparison-table thead th:first-child { width:24%; }
+.places-lifestyle-page .comparison-table thead th:not(:first-child) { width:38%; }
+.places-lifestyle-page .comparison-table tbody th { color:var(--navy-deep); font-weight:500; }
+.places-lifestyle-page .comparison-table tbody tr:last-child > * { border-bottom:0; }

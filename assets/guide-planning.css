@@ -1,0 +1,20 @@
+/* Planning navigation and the permanent Guide hierarchy; existing theme supplies the identity. */
+.guide-theme .guide-pillar { display: grid; grid-template-columns: 1.05fr 1fr; margin-bottom: 48px; }
+.guide-theme .guide-pillar .guide-card-media { height: 100%; aspect-ratio: 4 / 3; }
+.guide-theme .guide-pillar .guide-card-body { justify-content: center; padding: 36px; }
+.guide-theme .guide-pillar h2 { font-size: clamp(28px, 3vw, 42px); }
+.guide-theme .guide-topic { margin: 48px 0 0; }
+.guide-theme .guide-topic-title { color: var(--navy-deep); font-family: var(--guide-font); font-weight: 500; font-size: clamp(27px, 3vw, 36px); letter-spacing: -.03em; margin: 0 0 26px; }
+.guide-theme .guide-topic .guide-card h3 { color: #171717; font-family: var(--guide-font); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.15; font-weight: 500; letter-spacing: -.025em; }
+.guide-theme .story-toc { margin: 32px 0 42px; padding: 22px 24px; border: 1px solid var(--site-line); border-left: 2px solid var(--gold); border-radius: 14px; background: var(--site-bg); font-size: 16px; line-height: 1.6; }
+.guide-theme .story-toc p { margin: 0 0 10px; color: var(--navy-deep); font-weight: 600; }
+.guide-theme .story-toc ol { margin: 0; padding-left: 1.3em; }
+.guide-theme .story-toc a { display: block; }
+.guide-theme .story-toc li + li { margin-top: 8px; }
+.guide-theme .story-section h2 { scroll-margin-top: 110px; }
+@media (max-width: 700px) {
+  .guide-theme .guide-pillar { display: flex; margin-bottom: 36px; }
+  .guide-theme .guide-pillar .guide-card-media { height: auto; }
+  .guide-theme .guide-pillar .guide-card-body { padding: 22px 20px; }
+  .guide-theme .guide-topic { margin-top: 36px; }
+}
