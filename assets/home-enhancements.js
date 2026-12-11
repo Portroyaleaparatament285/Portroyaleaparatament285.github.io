@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var spanish = document.documentElement.lang === "es";
+  var spanish = /^es(?:-|$)/i.test(document.documentElement.lang);
   var topBar = document.getElementById("readerTopBar");
   var mainNavigation = topBar && topBar.querySelector(".navlinks");
   if (mainNavigation) {
