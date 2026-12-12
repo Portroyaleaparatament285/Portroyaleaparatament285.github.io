@@ -17,3 +17,14 @@
   margin: 0 auto 26px;
   background: rgba(32, 37, 45, .12);
 }
+
+.site-footer-editorial-link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 12px auto;
+  color: inherit;
+  font-size: 14px;
+  line-height: 1.55;
+  text-underline-offset: 4px;
+}

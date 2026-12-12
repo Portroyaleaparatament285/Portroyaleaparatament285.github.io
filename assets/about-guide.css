@@ -254,3 +254,24 @@ body.about-guide-page {
     transition: none;
   }
 }
+
+.guide-home-footer .guide-editorial-link {
+  color: inherit;
+  font-size: 14px;
+  line-height: 1.55;
+  text-underline-offset: 4px;
+}
+.about-guide-page .editorial-transparency {
+  grid-column: 1 / -1;
+  width: min(100%, 850px);
+  margin: 0 auto;
+  padding-top: 40px;
+  border-top: 1px solid rgba(32, 37, 45, .16);
+  scroll-margin-top: 120px;
+}
+.about-guide-page .editorial-transparency h2 {
+  margin: 0 0 24px;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.2;
+}
+.about-guide-page .editorial-transparency p { line-height: 1.75; }
