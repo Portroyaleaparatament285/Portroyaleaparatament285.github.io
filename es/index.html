@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link as="image" href="/hero-optimized.avif" imagesrcset="/hero-mobile.avif 768w, /hero-optimized.avif 1024w" imagesizes="100vw" rel="preload" type="image/avif" fetchpriority="high">
-<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20260818-about3"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=20261114-opt66"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
+<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20260818-about3"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=20261212"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
 <title>Port Royale 285: apartamento vacacional con piscina climatizada</title>
 <meta content="Disfruta de una estancia tranquila en Port Royale 285, Los Cristianos, Tenerife. Apartamento vacacional con cocina propia y acceso directo a la piscina comunitaria climatizada." name="description">
 <meta content="index,follow,max-image-preview:large" name="robots">
@@ -984,11 +984,6 @@ body {
   text-decoration: none;
   transform: translateY(-2px);
 }
-.review-social .actions{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-}
 
 .google-btn,
 .facebook-btn{
@@ -1433,28 +1428,6 @@ body {
 }
 /* Mobile card density tune-up: keeps buttons unchanged, reduces repeated card weight. */
 @media (max-width: 640px) {
-  #reviews .grid {
-    gap: 10px !important;
-  }
-
-  #reviews .card {
-    padding: 14px !important;
-    box-shadow: none !important;
-  }
-
-  #reviews .card h3 {
-    font-size: 16px !important;
-    line-height: 1.28 !important;
-    margin-bottom: 7px !important;
-  }
-
-  #reviews .card p {
-    font-size: 14px !important;
-    line-height: 1.45 !important;
-    color: #4f5661 !important;
-    margin: 7px 0 !important;
-  }
-
   .good-to-know {
     margin-top: 14px !important;
   }
@@ -1527,12 +1500,6 @@ body {
 
 /* Codex: wider desktop layout, still framed and elegant */
 
-/* Codex: extra Booking review fills desktop grid only */
-@media (max-width: 640px) {
-  .desktop-only-review {
-    display: none !important;
-  }
-}
 /* Codex: restore full gallery grid on desktop, keep single-card gallery on mobile */
 @media (min-width: 641px) {
 
@@ -1908,8 +1875,8 @@ html.reader-nav-expanded #reviews {
 
 <link rel="stylesheet" href="/assets/guide-shell.css?v=20261114-css-audit60">
 <link rel="stylesheet" href="/assets/about-guide.css?v=20260818-about3">
-<link rel="stylesheet" href="/assets/home-enhancements.css?v=20261114-opt66">
-<script src="/assets/home-enhancements.js?v=20261102-startup49" defer></script>
+<link rel="stylesheet" href="/assets/home-enhancements.css?v=20261212">
+<script src="/assets/home-enhancements.js?v=20261212" defer></script>
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=20261101-theme24">
 <script src="/assets/analytics-consent.js?v=20261022-compact1" defer></script>
 </head>
@@ -1976,7 +1943,7 @@ html.reader-nav-expanded #reviews {
 </section>
 <ul class="trust-strip" aria-label="Reserva con confianza">
   <li><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z"/><path d="m8 12 3 3 5-6"/></svg><div class="trust-copy"><strong>Vivienda vacacional autorizada</strong><span>VV-38-4-0101051</span></div></li>
-  <li><a href="#reviews"><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v13l-8 5-8-5V3Z"/><path d="m8 10 3 3 5-6"/></svg><div class="trust-copy"><strong>9,5/10 en Booking.com</strong><span>25 reseñas verificadas</span></div></a></li>
+  <li><a href="#reviews"><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v13l-8 5-8-5V3Z"/><path d="m8 10 3 3 5-6"/></svg><div class="trust-copy"><strong>Reseñas de huéspedes</strong><span>Leer en Booking.com</span></div></a></li>
   <li><a href="https://www.booking.com/Share-HnffRCx" target="_blank" rel="noopener"><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M8 10V6a4 4 0 0 1 8 0v4M12 15v3"/></svg><div class="trust-copy"><strong>Reserva segura</strong><span>A través de Booking.com</span></div></a></li>
 </ul>
 </div>
@@ -2107,75 +2074,8 @@ html.reader-nav-expanded #reviews {
 </div>
 </section>
 <section class="section" id="reviews">
-<div class="section-heading"><div class="section-kicker">En palabras de nuestros huéspedes</div><h2>Qué opinan nuestros huéspedes</h2></div>
-<div class="reviews-summary">
-<div>
-<h3><span class="review-total-score" aria-label="9,5 sobre 10">9,5</span><span>Excepcional en Booking.com</span></h3>
-<p>Basado en 25 reseñas verificadas de huéspedes.</p>
-</div>
-<a href="https://www.booking.com/Share-HnffRCx" target="_blank" rel="noopener">Leer todas las opiniones en Booking.com →</a>
-</div>
-<div class="review-carousel" role="region" aria-roledescription="carrusel" aria-label="Reseñas de huéspedes, navegación manual">
-<div class="review-track" id="review-track" role="group" aria-label="Reseñas de huéspedes">
-<!-- Fechas, puntuaciones y fragmentos originales comprobados en Booking.com el 15 de octubre de 2026. -->
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">J</span><div class="review-guest-details"><h3>Jan</h3><span class="review-country">Finlandia</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="en"><p>“Access from the room to the pool was nice and location was quiet at night so we had no trouble sleeping”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-01-05">5 ene 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">B</span><div class="review-guest-details"><h3>Brianna</h3><span class="review-country">Reino Unido</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="en"><p>“Amazing stay from start to finish. Clean and loved the easy access to pool area.”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-06-13">13 jun 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">B</span><div class="review-guest-details"><h3>Brigitte</h3><span class="review-country">Francia</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="fr"><p>“Un grand merci pour la propreté de cet appartement […] l’accès direct à la piscine est un luxe”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-05-12">12 may 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">A</span><div class="review-guest-details"><h3>Antonio</h3><span class="review-country">España</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="es"><p>“Bonito y bien cuidado. La atención personal de Catalina, lo mejor.”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-03-21">21 mar 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">M</span><div class="review-guest-details"><h3>Milemar</h3><span class="review-country">España</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="es"><p>“Me encantó que estaba todo muy limpio y acogedor repetiría más veces…”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-09-02">2 sept 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">V</span><div class="review-guest-details"><h3>Valery</h3><span class="review-country">Italia</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="it"><p>“La casa è veramente bellissima e la posizione ottima in una struttura tranquilla e dotata di ogni comfort”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-08-06">6 ago 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">S</span><div class="review-guest-details"><h3>Soraya</h3><span class="review-country">España</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="es"><p>“El apartamento es amplio, muy luminoso y limpio! Está muy bien acondicionado, no le falta detalle!”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-08-05">5 ago 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">L</span><div class="review-guest-details"><h3>Lucian</h3><span class="review-country">Rumanía</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="en"><p>“Everything was very good!”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-07-18">18 jul 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">M</span><div class="review-guest-details"><h3>Maxime</h3><span class="review-country">Francia</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="en"><p>“Pool was great”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-10-11">11 oct 2026</time></a>
-</article>
-<article class="card review-card">
-<div class="review-guest"><span class="review-avatar" aria-hidden="true">E</span><div class="review-guest-details"><h3>Estela</h3><span class="review-country">España</span></div><span class="review-score" aria-label="10 sobre 10">10</span></div>
-<blockquote class="review-quote" lang="es"><p>“Todo en general,tenía hasta el último detalle […] acceso directo justo en la piscina ,me encantó”</p></blockquote>
-<a class="review-source" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener"><img src="/assets/booking-icon.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Booking.com</span><time datetime="2026-06-23">23 jun 2026</time></a>
-</article>
-</div>
-<div class="review-controls" hidden>
-<button class="review-arrow" type="button" data-review-previous aria-label="Reseñas anteriores" aria-controls="review-track"><svg class="review-arrow-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
-<span class="review-status" aria-live="polite" aria-atomic="true"></span>
-<button class="review-arrow" type="button" data-review-next aria-label="Reseñas siguientes" aria-controls="review-track"><svg class="review-arrow-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
-</div>
-<p class="review-selection-note">Selección de comentarios de huéspedes verificados de Booking.com, reproducidos en sus idiomas originales.</p>
-</div>
+<div class="section-heading"><div class="section-kicker">Reseñas de huéspedes</div><h2>Qué opinan nuestros huéspedes</h2></div>
+<a class="reviews-link" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener">Leer las reseñas en Booking.com →</a>
 </section>
 <section class="section" id="stay">
 <div class="section-heading"><div class="section-kicker">Prepara tu estancia</div><h2>Información sobre tu estancia</h2><p class="section-deck">Todo lo que conviene saber antes de llegar.</p></div>
