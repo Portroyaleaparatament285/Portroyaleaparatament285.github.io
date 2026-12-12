@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link as="image" href="/hero-optimized.avif" imagesrcset="/hero-mobile.avif 768w, /hero-optimized.avif 1024w" imagesizes="100vw" rel="preload" type="image/avif" fetchpriority="high">
-<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20260818-about3"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=20261212"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
+<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20260818-about3"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=20261212-2"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
 <title>Port Royale 285: apartamento vacacional con piscina climatizada</title>
 <meta content="Disfruta de una estancia tranquila en Port Royale 285, Los Cristianos, Tenerife. Apartamento vacacional con cocina propia y acceso directo a la piscina comunitaria climatizada." name="description">
 <meta content="index,follow,max-image-preview:large" name="robots">
@@ -1822,22 +1822,19 @@ body {
 
 /* Keep in-page section headings visible below the adaptive header. */
 #stay,
-#gallery,
-#reviews {
+#gallery {
   scroll-margin-top: 88px;
 }
 
 @media (max-width: 1020px) {
   #stay,
-  #gallery,
-  #reviews {
+  #gallery {
     scroll-margin-top: 124px;
   }
 }
 
 html.reader-nav-expanded #stay,
-html.reader-nav-expanded #gallery,
-html.reader-nav-expanded #reviews {
+html.reader-nav-expanded #gallery {
   scroll-margin-top: 190px;
 }
 </style>
@@ -1875,10 +1872,10 @@ html.reader-nav-expanded #reviews {
 
 <link rel="stylesheet" href="/assets/guide-shell.css?v=20261114-css-audit60">
 <link rel="stylesheet" href="/assets/about-guide.css?v=20260818-about3">
-<link rel="stylesheet" href="/assets/home-enhancements.css?v=20261212">
+<link rel="stylesheet" href="/assets/home-enhancements.css?v=20261212-2">
 <script src="/assets/home-enhancements.js?v=20261212" defer></script>
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=20261101-theme24">
-<script src="/assets/analytics-consent.js?v=20261022-compact1" defer></script>
+<script src="/assets/analytics-consent.js?v=20261212" defer></script>
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
@@ -1921,7 +1918,7 @@ html.reader-nav-expanded #reviews {
 <div class="brand-sub">Apartment 285</div>
 </div>
 </a>
-<nav class="navlinks" aria-label="Navegación principal"><a href="#stay">Información</a><a href="#gallery">Galería</a><a href="#reviews">Reseñas</a><a class="nav-desktop-only" href="#contact">Contacto</a><a class="nav-booking-link" href="https://www.booking.com/Share-HnffRCx" target="_blank" rel="noopener">Ver fechas</a></nav>
+<nav class="navlinks" aria-label="Navegación principal"><a href="#stay">Información</a><a href="#gallery">Galería</a><a class="nav-desktop-only" href="#contact">Contacto</a><a class="nav-booking-link" href="https://www.booking.com/Share-HnffRCx" target="_blank" rel="noopener">Ver fechas</a></nav>
 </header>
 <main id="main-content" tabindex="-1">
 <div class="hero-scene">
@@ -1943,7 +1940,6 @@ html.reader-nav-expanded #reviews {
 </section>
 <ul class="trust-strip" aria-label="Reserva con confianza">
   <li><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z"/><path d="m8 12 3 3 5-6"/></svg><div class="trust-copy"><strong>Vivienda vacacional autorizada</strong><span>VV-38-4-0101051</span></div></li>
-  <li><a href="#reviews"><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v13l-8 5-8-5V3Z"/><path d="m8 10 3 3 5-6"/></svg><div class="trust-copy"><strong>Reseñas de huéspedes</strong><span>Leer en Booking.com</span></div></a></li>
   <li><a href="https://www.booking.com/Share-HnffRCx" target="_blank" rel="noopener"><svg class="trust-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M8 10V6a4 4 0 0 1 8 0v4M12 15v3"/></svg><div class="trust-copy"><strong>Reserva segura</strong><span>A través de Booking.com</span></div></a></li>
 </ul>
 </div>
@@ -2072,10 +2068,6 @@ html.reader-nav-expanded #reviews {
 </div>
 </div>
 </div>
-</section>
-<section class="section" id="reviews">
-<div class="section-heading"><div class="section-kicker">Reseñas de huéspedes</div><h2>Qué opinan nuestros huéspedes</h2></div>
-<a class="reviews-link" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html#tab-reviews" target="_blank" rel="noopener">Leer las reseñas en Booking.com →</a>
 </section>
 <section class="section" id="stay">
 <div class="section-heading"><div class="section-kicker">Prepara tu estancia</div><h2>Información sobre tu estancia</h2><p class="section-deck">Todo lo que conviene saber antes de llegar.</p></div>
@@ -2338,10 +2330,10 @@ Port Royale Apartment 285 · Los Cristianos · Tenerife
   }
 
   function shouldUseBottomBar() {
-    const reviews = document.getElementById('reviews');
+    const stay = document.getElementById('stay');
     if (!isMobileNav()) return false;
-    if (!reviews) return window.scrollY > 600;
-    return window.scrollY >= (reviews.offsetTop - 80);
+    if (!stay) return window.scrollY > 600;
+    return window.scrollY >= (stay.offsetTop - 80);
   }
 
   function showBars() {

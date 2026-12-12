@@ -96,7 +96,6 @@ function page(options = {}) {
         if (position === "mobile" && selector === "#readerBottomBar, .sticky-cta") return anchor;
         if (position === "header" && selector === "header, .site-nav") return anchor;
         if (position === "cta" && selector === ".cta-band") return anchor;
-        if (position === "reviews" && selector === "#reviews") return anchor;
         return null;
       } };
       emit(documentListeners, button === 1 ? "auxclick" : "click", { target: anchor, button });
@@ -226,18 +225,18 @@ test("preview and other hosts: zero Google scripts even after saved or new accep
 
 test("booking_click is consent gated, query-free and distinguishes link positions", () => {
   const p = page(); p.booking(); assert.equal(p.commands().length, 0); p.accept();
-  for (const position of ["header", "mobile", "cta", "reviews", "content"]) p.booking(undefined, position);
+  for (const position of ["header", "mobile", "cta", "content"]) p.booking(undefined, position);
   p.booking("https://booking.com.evil.example/"); p.booking("https://example.com/"); p.booking(undefined, "header", 2);
   const events = p.commands().filter(args => args[0] === "event");
-  assert.equal(events.length, 5);
-  assert.deepEqual(events.map(args => args[2].link_position), ["top_navigation", "mobile_bar", "booking_section", "reviews", "content"]);
+  assert.equal(events.length, 4);
+  assert.deepEqual(events.map(args => args[2].link_position), ["top_navigation", "mobile_bar", "booking_section", "content"]);
   for (const event of events) {
     assert.equal(event[1], "booking_click");
     assert.equal(event[2].link_url, "https://www.booking.com/Share-HnffRCx");
     assert.equal(event[2].send_to, ID);
   }
   p.booking(undefined, "header", 1);
-  assert.equal(p.commands().filter(args => args[0] === "event").length, 6);
+  assert.equal(p.commands().filter(args => args[0] === "event").length, 5);
 });
 
 test("other-tab refusal and back/forward restoration stop an already running tag", () => {

@@ -21,7 +21,7 @@
 
 .trust-strip {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   list-style: none;
 }
 .trust-strip li { margin: 0; }
@@ -708,30 +708,6 @@ body {
 .home-page #gallery .gallery-open-btn::after { content: "↗"; margin-left: 15px; font-size: 16px; }
 .home-page #gallery .gallery-open-btn:hover { background: var(--gold) !important; color: var(--navy-deep) !important; }
 
-/* A navy interlude links directly to guest reviews on Booking.com. */
-.home-page #main-content > #reviews {
-  margin: 12px auto 0 !important;
-  padding: 50px 30px !important;
-  color: var(--paper);
-  background: var(--navy-card);
-  border-radius: var(--home-card-radius) !important;
-}
-.home-page #reviews h2 { color: var(--paper); }
-.home-page #reviews .section-kicker { color: var(--gold); }
-.home-page #reviews .reviews-link {
-  display: inline-flex;
-  align-items: center;
-  max-width: 100%;
-  min-height: 44px;
-  color: var(--gold-soft);
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.6;
-  text-decoration: underline;
-  text-underline-offset: 5px;
-}
-.home-page #reviews .reviews-link:hover { color: var(--paper); }
-.home-page #reviews :focus-visible,
 .home-page #gallery .gallery-open-btn:focus-visible { outline-color: var(--gold-soft); }
 
 /* Arrival and practical details use quiet dividers rather than nested cards. */
@@ -948,7 +924,6 @@ body {
   .home-page #gallery .gallery .photo:not(:first-child) { display: none !important; }
   .home-page #gallery .gallery .photo:first-child .caption { padding: 90px 21px 23px; }
   .home-page #gallery .photo:first-child .caption-heading { font-size: 22px; }
-  .home-page #main-content > #reviews { padding: 34px 20px !important; }
   .home-page #stay .stay-location-layout { grid-template-columns: 1fr; gap: 20px; }
   .home-page .stay-address { padding: 23px; }
   .home-page .arrival-times { grid-template-columns: 1fr 1fr; padding-bottom: 18px; }
@@ -1217,7 +1192,7 @@ body {
     z-index: 2;
     grid-column: 1;
     grid-row: 2;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     width: calc(100% - 40px);
     max-width: 722px;
     min-width: 0;
@@ -1250,25 +1225,16 @@ body {
   .home-page .hero-scene > .trust-strip .trust-copy { min-width: 0; overflow-wrap: anywhere; }
   .home-page .hero-scene > .trust-strip strong { font-size: 15px; line-height: 1.35; }
   .home-page .hero-scene > .trust-strip span { font-size: 14px; line-height: 1.45 !important; }
-  .home-page .hero-scene > .trust-strip li:nth-child(2) {
-    align-items: flex-start;
-    padding: 12px 10px 4px 0;
-  }
-  .home-page .hero-scene > .trust-strip li:nth-child(3) {
-    align-items: flex-start;
-    padding: 12px 0 4px 10px;
-    border-left: 1px solid rgba(230, 210, 151, .25);
-  }
   .home-page .hero-scene > .trust-strip li:not(:first-child) > a {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 25px minmax(0, max-content) 25px;
     align-items: center;
+    justify-content: center;
     width: 100%;
-    gap: 6px;
+    column-gap: 8px;
   }
   .home-page .hero-scene > .trust-strip li:not(:first-child) .trust-copy { width: 100%; }
   .home-page .hero-scene > .trust-strip li:not(:first-child) .trust-icon {
-    flex: 0 0 20px;
     width: 20px;
     height: 20px;
   }

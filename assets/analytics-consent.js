@@ -239,8 +239,7 @@
     if (!/(^|\.)booking\.com$/.test(destination.hostname)) return;
     var position = anchor.closest("#readerBottomBar, .sticky-cta") ? "mobile_bar" :
       anchor.closest("header, .site-nav") ? "top_navigation" :
-      anchor.closest(".cta-band") ? "booking_section" :
-      anchor.closest("#reviews") ? "reviews" : "content";
+      anchor.closest(".cta-band") ? "booking_section" : "content";
     window.gtag("event", "booking_click", {
       send_to: measurementId,
       link_domain: destination.hostname,
