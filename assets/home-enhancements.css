@@ -1261,3 +1261,42 @@ body {
     padding-bottom: 20px !important;
   }
 }
+
+/* Contact, Guide navigation and pool information. */
+#contact .contact-confidence {
+  margin-block-start: 28px;
+  padding-block-start: 24px;
+  border-block-start: 1px solid rgba(8, 28, 47, .14);
+}
+#contact .contact-confidence h3 {
+  margin: 0 0 12px;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+#contact .contact-confidence p { margin: 0 0 12px; font-size: 16px; line-height: 1.65; }
+#contact .contact-confidence-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+#contact .contact-confidence-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#contact .contact-confidence-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+#readerTopBar .navlinks a.nav-guide-link { color: #e3b54b !important; }
+#readerTopBar .navlinks a.nav-guide-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.contact-card .pool-safety-note, .pool-safety-note { margin-top: 16px; padding: 12px 14px; border-inline-start: 2px solid currentColor; font-size: .9rem; line-height: 1.6; color: inherit; background: transparent; text-align: start; box-sizing: border-box; }
+.pool-safety-note strong { display: block; font-weight: 600; margin-bottom: 4px; }
+.pool-safety-note p { margin: 0; font-size: inherit; line-height: inherit; }
+@media (max-width: 600px) { .pool-safety-note { font-size: .875rem; padding: 10px 12px; margin-top: 12px; } }
+
+/* Four visible homepage links use two rows when the existing adaptive navigation expands. */
+@media (max-width: 1020px) {
+  .home-page #readerTopBar.reader-nav-expanded .navlinks a.nav-booking-link { grid-column: auto !important; }
+}

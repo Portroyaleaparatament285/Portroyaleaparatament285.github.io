@@ -1,0 +1,12 @@
+.budget-page .budget-body .budget-photo-section { display: flow-root; }
+.budget-page .budget-body .budget-callout {
+  padding: 22px 24px;
+  border: 1px solid var(--site-line);
+  border-inline-start: 2px solid var(--gold);
+  border-radius: 14px;
+  color: var(--navy-deep);
+  background: var(--site-bg);
+}
+.budget-page .budget-body .budget-cover-caption { margin-bottom: 32px; text-align: center; }
+.budget-page .budget-body .budget-closing { margin-top: 40px; font-style: italic; color: var(--navy-deep); }
+.budget-page .budget-body .budget-sources { margin-top: 36px; }

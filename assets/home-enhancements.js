@@ -2,6 +2,7 @@
   "use strict";
 
   var spanish = /^es(?:-|$)/i.test(document.documentElement.lang);
+  var german = /^de(?:-|$)/i.test(document.documentElement.lang);
   var topBar = document.getElementById("readerTopBar");
   var mainNavigation = topBar && topBar.querySelector(".navlinks");
   if (mainNavigation) {
@@ -69,7 +70,7 @@
     loadMap.addEventListener("click", function () {
       if (map.querySelector("iframe")) return;
       var frame = document.createElement("iframe");
-      frame.title = spanish ? "Ubicación de Port Royale Apartment 285 en Google Maps" : "Port Royale Apartment 285 location on Google Maps";
+      frame.title = german ? "Port Royale Apartment 285 auf Google Maps" : spanish ? "Ubicación de Port Royale Apartment 285 en Google Maps" : "Port Royale Apartment 285 location on Google Maps";
       frame.width = "600";
       frame.height = "320";
       frame.allowFullscreen = true;
@@ -138,7 +139,7 @@
 
     function announceCopiedLink() {
       window.clearTimeout(shareStatusTimer);
-      shareStatus.textContent = spanish ? "Enlace copiado" : "Link copied";
+      shareStatus.textContent = german ? "Link kopiert" : spanish ? "Enlace copiado" : "Link copied";
       shareStatusTimer = window.setTimeout(function () { shareStatus.textContent = ""; }, 3000);
     }
 
