@@ -1303,3 +1303,31 @@ body {
   .home-page #readerTopBar .nav-label-short { display: inline; }
   .home-page #readerTopBar.reader-nav-expanded .navlinks a.nav-booking-link { grid-column: auto !important; }
 }
+
+/* A single pair of fine gold rules frames the complete introductory group. */
+.home-page .hero-scene .hero .eyebrow {
+  --intro-rule-width: 32px;
+  --intro-rule-gap: 16px;
+  position: relative;
+  width: max-content;
+  max-width: 100%;
+}
+.home-page .hero .eyebrow::before,
+.home-page .hero .eyebrow::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: var(--intro-rule-width);
+  height: 1px;
+  background: var(--gold);
+  opacity: .65;
+  pointer-events: none;
+}
+.home-page .hero .eyebrow::before { right: calc(100% + var(--intro-rule-gap)); }
+.home-page .hero .eyebrow::after { left: calc(100% + var(--intro-rule-gap)); }
+@media (max-width: 1020px) {
+  .home-page .hero-scene .hero .eyebrow {
+    --intro-rule-width: clamp(8px, calc(20vw - 56px), 20px);
+    --intro-rule-gap: 6px;
+  }
+}
