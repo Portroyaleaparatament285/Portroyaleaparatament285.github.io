@@ -1340,3 +1340,21 @@ body {
   .home-page .hero .eyebrow::before,
   .home-page .hero .eyebrow::after { animation: none; }
 }
+
+@media (min-width: 1021px) {
+  .home-page .hero-scene .hero .eyebrow {
+    align-items: center;
+  }
+}
+
+@media (max-width: 640px) {
+  html:lang(de) .home-page #contact .contact-btn-text {
+    white-space: normal !important;
+  }
+}
+
+@media (min-width: 1021px) and (max-width: 1060px) {
+  html:lang(de) .home-page #readerTopBar .navlinks {
+    column-gap: 8px !important;
+  }
+}
