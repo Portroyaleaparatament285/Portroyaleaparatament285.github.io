@@ -1,0 +1,42 @@
+.guide-theme .guide-topic[aria-labelledby="personal-stories"] > .mf-card.mf-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  align-items: stretch;
+  overflow: hidden;
+  margin-bottom: 24px;
+  border: 1px solid var(--site-line);
+  border-radius: 14px;
+  background: var(--navy-card);
+  color: var(--paper);
+  text-decoration: none;
+}
+.guide-theme .mf-card.mf-feature > div { display: flex; flex-direction: column; justify-content: center; min-width: 0; padding: clamp(32px, 3.5vw, 40px); }
+.guide-theme .mf-card.mf-feature h3 { margin: 12px 0 16px; color: inherit; font: inherit; font-size: clamp(28px, 3vw, 40px); font-weight: 500; line-height: 1.2; text-wrap: balance; }
+.guide-theme .mf-card.mf-feature p { margin: 0 0 16px; color: inherit; text-wrap: pretty; }
+.guide-theme .mf-card.mf-feature .mf-label { color: var(--gold-soft); font-size: 12px; font-weight: 600; letter-spacing: .08em; }
+.guide-theme .mf-card.mf-feature .mf-read { color: var(--gold-soft); text-decoration: underline; text-underline-offset: 4px; }
+.guide-theme .mf-card.mf-feature:focus-visible { outline: 3px solid var(--navy-deep); outline-offset: 4px; }
+.guide-theme .about-manifesto-link a {
+  color: var(--navy-deep);
+  font-weight: 500;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 4px;
+}
+@media (hover: hover) {
+  .guide-theme .mf-card.mf-feature:hover h3 { text-decoration: underline; text-underline-offset: 5px; }
+  .guide-theme .about-manifesto-link a:hover { text-decoration-color: currentColor; }
+}
+@media (max-width: 767px) {
+  .guide-theme .guide-topic[aria-labelledby="personal-stories"] > .mf-card.mf-feature { grid-template-columns: minmax(0, 1fr); }
+  .guide-theme .mf-card.mf-feature > div { padding: 24px; }
+}
+/* No animation and no changes to the three existing cards or their grid. */
+
+/* Responsive picture wrappers occupy the image column without overflowing it. */
+.guide-theme .mf-card.mf-feature > picture { display: block; min-width: 0; height: 100%; }
+.guide-theme .mf-card.mf-feature > picture img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+@media (max-width: 767px) {
+  .guide-theme .mf-card.mf-feature > picture { height: auto; }
+  .guide-theme .mf-card.mf-feature > picture img { height: auto; object-fit: contain; }
+}
