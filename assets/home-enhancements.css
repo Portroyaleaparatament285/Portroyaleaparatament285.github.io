@@ -1322,12 +1322,21 @@ body {
   background: var(--gold);
   opacity: .65;
   pointer-events: none;
+  animation: introRulesFade .7s cubic-bezier(.22, 1, .36, 1) .8s both;
 }
 .home-page .hero .eyebrow::before { right: calc(100% + var(--intro-rule-gap)); }
 .home-page .hero .eyebrow::after { left: calc(100% + var(--intro-rule-gap)); }
+@keyframes introRulesFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: .65; transform: translateY(0); }
+}
 @media (max-width: 1020px) {
   .home-page .hero-scene .hero .eyebrow {
     --intro-rule-width: clamp(8px, calc(20vw - 56px), 20px);
     --intro-rule-gap: 6px;
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .hero .eyebrow::before,
+  .home-page .hero .eyebrow::after { animation: none; }
 }
