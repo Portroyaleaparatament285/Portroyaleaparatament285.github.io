@@ -1296,7 +1296,10 @@ body {
 .pool-safety-note p { margin: 0; font-size: inherit; line-height: inherit; }
 @media (max-width: 600px) { .pool-safety-note { font-size: .875rem; padding: 10px 12px; margin-top: 12px; } }
 
-/* Four visible homepage links use two rows when the existing adaptive navigation expands. */
+/* Compact mobile labels retain the full wording on desktop. */
+.home-page #readerTopBar .nav-label-short { display: none; }
 @media (max-width: 1020px) {
+  .home-page #readerTopBar .nav-label-full { display: none; }
+  .home-page #readerTopBar .nav-label-short { display: inline; }
   .home-page #readerTopBar.reader-nav-expanded .navlinks a.nav-booking-link { grid-column: auto !important; }
 }
