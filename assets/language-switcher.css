@@ -6,6 +6,98 @@ html[data-language="es"]:not([data-language-ready="true"]) body {
   display: none !important;
 }
 
+/* The mobile disclosure reuses the existing language links and desktop layout. */
+@media (max-width: 1020px) {
+  .lang-switch.mobile-language-menu {
+    display: block;
+  }
+
+  .lang-switch.mobile-language-menu > .language-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 52px;
+    min-height: 44px;
+    padding: 8px;
+    color: #e3b54b;
+    font: 700 12px/1 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  .error-page .lang-switch.mobile-language-menu > .language-menu-toggle {
+    color: #80602b;
+  }
+
+  .language-menu-chevron {
+    width: 6px;
+    height: 6px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  .language-menu-toggle[aria-expanded="true"] .language-menu-chevron {
+    transform: translateY(2px) rotate(225deg);
+  }
+
+  .lang-switch.mobile-language-menu .language-menu-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    width: 190px;
+    max-width: calc(100vw - 24px);
+    padding: 6px 0;
+    overflow: hidden;
+    border: 1px solid rgba(8, 28, 47, .16);
+    border-top: 2px solid #e3b54b;
+    border-radius: 12px;
+    background: #fcf8f0;
+    box-shadow: 0 12px 30px rgba(8, 28, 47, .18);
+  }
+
+  .lang-switch.mobile-language-menu .language-menu-panel[hidden] {
+    display: none !important;
+  }
+
+  .lang-switch.mobile-language-menu .language-menu-panel :is(a, button) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 10px 18px;
+    border-radius: 0;
+    color: #081c2f;
+    font: 400 15px/1.4 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: 0;
+    text-align: left;
+  }
+
+  .lang-switch.mobile-language-menu .language-menu-panel :is(a, button):is(:hover, :focus-visible, .active, [aria-current="page"], [aria-pressed="true"]) {
+    color: #081c2f;
+    background: #e8edf0;
+  }
+
+  .lang-switch.mobile-language-menu :is(a, button)::before,
+  .lang-switch.mobile-language-menu :is(a, button)::after {
+    content: none !important;
+  }
+
+  .language-menu-code {
+    min-width: 20px;
+    color: #89692f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+  }
+
+  .language-menu-name { font-style: italic; }
+}
+
 .lang-switch {
   position: fixed;
   top: 18px;
