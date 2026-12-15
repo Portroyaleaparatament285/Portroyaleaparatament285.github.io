@@ -13,7 +13,7 @@
   var tag;
   var opener;
   var choice = readChoice();
-  var words = german ? {"title": "Optionale Analyse-Cookies", "description": "Mit Ihrer Zustimmung verwenden wir Google Analytics, um Besuche und Klicks auf Booking.com und Airbnb auszuwerten. Sie können dies ablehnen und die gesamte Website weiterhin nutzen.", "mobileDescription": "Optionale Google-Analytics-Cookies erfassen Besuche und Klicks auf Booking.com und Airbnb. Eine Ablehnung schränkt die Website nicht ein.", "privacy": "Datenschutz und Cookies (Englisch)", "accept": "Akzeptieren", "reject": "Ablehnen", "settings": "Cookie-Einstellungen", "close": "Aktuelle Auswahl beibehalten", "enabled": "Analyse zugelassen.", "disabled": "Analyse abgelehnt.", "preview": "Lokale Vorschau: Es werden keine Daten an Google Analytics gesendet."} : spanish ? {
+  var words = german ? {"title": "Optionale Analyse-Cookies", "description": "Mit Ihrer Zustimmung verwenden wir Google Analytics, um Besuche und Klicks auf Booking.com und Airbnb auszuwerten. Sie können dies ablehnen und die gesamte Website weiterhin nutzen.", "mobileDescription": "Optionale Google-Analytics-Cookies erfassen Besuche und Klicks auf Booking.com und Airbnb. Eine Ablehnung schränkt die Website nicht ein.", "privacy": "Impressum & Datenschutz", "accept": "Akzeptieren", "reject": "Ablehnen", "settings": "Cookie-Einstellungen", "close": "Aktuelle Auswahl beibehalten", "enabled": "Analyse zugelassen.", "disabled": "Analyse abgelehnt.", "preview": "Lokale Vorschau: Es werden keine Daten an Google Analytics gesendet."} : spanish ? {
     title: "Cookies de analítica opcionales",
     description: "Con tu permiso, usamos Google Analytics para conocer las visitas y los clics hacia Booking.com y Airbnb. Puedes rechazarlo y seguir usando todo el sitio.",
     mobileDescription: "Las cookies opcionales de Google Analytics miden visitas y clics a Booking.com y Airbnb. Rechazarlas no limita el sitio.",
@@ -146,7 +146,7 @@
   panel.appendChild(actions);
   var links = element("div", "pr-consent-links");
   var privacy = element("a", "pr-consent-privacy", words.privacy);
-  privacy.href = (spanish ? "/es/" : "/") + "legal-privacy.html#analytics-heading";
+  privacy.href = (german ? "/de/rechtliche-hinweise-datenschutz.html" : spanish ? "/es/legal-privacy.html" : "/legal-privacy.html") + "#analytics-heading";
   links.appendChild(privacy);
   var close = button("pr-consent-close", words.close, hidePanel);
   links.appendChild(close);
