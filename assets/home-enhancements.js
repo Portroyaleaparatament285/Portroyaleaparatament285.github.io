@@ -61,32 +61,6 @@
     updateMenuSection();
   }
 
-  var bookingChoice = document.getElementById("booking-choice");
-  if (bookingChoice && typeof bookingChoice.showModal === "function") {
-    var bookingTrigger;
-    document.querySelectorAll("[data-booking-choice]").forEach(function (trigger) {
-      trigger.setAttribute("role", "button");
-      trigger.setAttribute("aria-haspopup", "dialog");
-      trigger.setAttribute("aria-controls", bookingChoice.id);
-      trigger.addEventListener("click", function (event) {
-        event.preventDefault();
-        bookingTrigger = trigger;
-        bookingChoice.showModal();
-      });
-      trigger.addEventListener("keydown", function (event) {
-        if (event.key !== " ") return;
-        event.preventDefault();
-        if (!event.repeat) trigger.click();
-      });
-    });
-    bookingChoice.addEventListener("click", function (event) {
-      if (event.target === bookingChoice || event.target.closest("a[href]")) bookingChoice.close();
-    });
-    bookingChoice.addEventListener("close", function () {
-      if (bookingTrigger) bookingTrigger.focus({ preventScroll: true });
-    });
-  }
-
   var map = document.getElementById("location-map");
   var loadMap = document.querySelector(".map-load-btn");
   var hideMap = document.querySelector(".map-hide-btn");
