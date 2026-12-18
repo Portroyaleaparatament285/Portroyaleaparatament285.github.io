@@ -21,7 +21,7 @@
       window.addEventListener("resize", syncMenuOrder, { passive: true });
     }
   }
-  var sectionLinks = Array.from(document.querySelectorAll("#readerTopBar .navlinks a[href^='#']"));
+  var sectionLinks = Array.from(document.querySelectorAll("#readerTopBar .navlinks a[href^='#']:not([data-booking-choice])"));
   var menuSections = sectionLinks.map(function (link) {
     return { link: link, section: document.getElementById(link.hash.slice(1)) };
   }).filter(function (entry) { return entry.section; });
@@ -59,6 +59,32 @@
     window.addEventListener("resize", scheduleMenuSection, { passive: true });
     window.addEventListener("load", scheduleMenuSection);
     updateMenuSection();
+  }
+
+  var bookingChoice = document.getElementById("booking-choice");
+  if (bookingChoice && typeof bookingChoice.showModal === "function") {
+    var bookingTrigger;
+    document.querySelectorAll("[data-booking-choice]").forEach(function (trigger) {
+      trigger.setAttribute("role", "button");
+      trigger.setAttribute("aria-haspopup", "dialog");
+      trigger.setAttribute("aria-controls", bookingChoice.id);
+      trigger.addEventListener("click", function (event) {
+        event.preventDefault();
+        bookingTrigger = trigger;
+        bookingChoice.showModal();
+      });
+      trigger.addEventListener("keydown", function (event) {
+        if (event.key !== " ") return;
+        event.preventDefault();
+        if (!event.repeat) trigger.click();
+      });
+    });
+    bookingChoice.addEventListener("click", function (event) {
+      if (event.target === bookingChoice || event.target.closest("a[href]")) bookingChoice.close();
+    });
+    bookingChoice.addEventListener("close", function () {
+      if (bookingTrigger) bookingTrigger.focus({ preventScroll: true });
+    });
   }
 
   var map = document.getElementById("location-map");

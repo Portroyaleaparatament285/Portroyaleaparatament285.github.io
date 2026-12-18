@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link as="image" href="/hero-optimized.avif" imagesrcset="/hero-mobile.avif 768w, /hero-optimized.avif 1024w" imagesizes="100vw" rel="preload" type="image/avif" fetchpriority="high">
-<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20261212-audit1"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=20261218-booking-actions"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
+<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20261212-audit1"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=booking-choice1"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
 <title>Ferienwohnung Los Cristianos mit beheiztem Pool | Port Royale 285</title>
 <meta name="description" content="Entdecken Sie Port Royale 285, eine ruhige Ferienwohnung in Los Cristianos auf Teneriffa mit direktem Zugang zum ganzjährig beheizten Gemeinschaftspool.">
 <meta content="index,follow,max-image-preview:large" name="robots">
@@ -1861,8 +1861,8 @@ html.reader-nav-expanded #gallery {
 
 <link rel="stylesheet" href="/assets/guide-shell.css?v=20261114-css-audit60">
 <link rel="stylesheet" href="/assets/about-guide.css?v=20261212-audit1">
-<link rel="stylesheet" href="/assets/home-enhancements.css?v=20261218-booking-actions">
-<script src="/assets/home-enhancements.js?v=20261214-integration1" defer></script>
+<link rel="stylesheet" href="/assets/home-enhancements.css?v=booking-choice1">
+<script src="/assets/home-enhancements.js?v=booking-choice1" defer></script>
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=20261101-theme24">
 <script src="/assets/analytics-consent.js?v=20261215-de-v2" defer></script>
 <meta property="og:locale:alternate" content="en_GB">
@@ -1889,7 +1889,7 @@ html.reader-nav-expanded #gallery {
 <div class="brand-sub">Apartment 285</div>
 </div>
 </a>
-<nav class="navlinks" aria-label="Hauptnavigation"><a href="#stay" aria-label="Informationen"><span class="nav-label-full">Informationen</span><span class="nav-label-short" aria-hidden="true">Info</span></a><a href="#gallery">Galerie</a><a class="nav-desktop-only" href="#contact">Kontakt</a><a class="nav-guide-link" href="/de/tenerife-guide.html">Tenerife Guide</a><a class="nav-booking-link" href="https://www.booking.com/hotel/es/port-royale-pool-view.de.html?lang=de" target="_blank" rel="noopener" aria-label="Verfügbarkeit prüfen"><span class="nav-label-full">Verfügbarkeit prüfen</span><span class="nav-label-short" aria-hidden="true">Verfügbarkeit</span></a></nav>
+<nav class="navlinks" aria-label="Hauptnavigation"><a href="#stay" aria-label="Informationen"><span class="nav-label-full">Informationen</span><span class="nav-label-short" aria-hidden="true">Info</span></a><a href="#gallery">Galerie</a><a class="nav-desktop-only" href="#contact">Kontakt</a><a class="nav-guide-link" href="/de/tenerife-guide.html">Tenerife Guide</a><a class="nav-booking-link" href="#booking-platforms" data-booking-choice aria-label="Verfügbarkeit prüfen"><span class="nav-label-full">Verfügbarkeit prüfen</span><span class="nav-label-short" aria-hidden="true">Verfügbarkeit</span></a></nav>
 </header>
 <main id="main-content" tabindex="-1">
 <div class="hero-scene">
@@ -1904,7 +1904,7 @@ html.reader-nav-expanded #gallery {
 <h1>Ihre Ferienwohnung in Los Cristianos auf Teneriffa</h1>
 <p>Eine einladende Ferienwohnung in ruhiger Wohnlage an einem Hang in Los Cristianos.</p>
 <div class="actions">
-<a class="btn primary booking-btn" href="https://www.booking.com/hotel/es/port-royale-pool-view.de.html?lang=de" target="_blank" rel="noopener">Verfügbarkeit prüfen</a>
+<a class="btn primary booking-btn" href="#booking-platforms" data-booking-choice>Verfügbarkeit prüfen</a>
 <a class="btn secondary" href="#gallery">Galerie</a>
 </div>
 </div>
@@ -2081,7 +2081,7 @@ Arona, Teneriffa, Spanien</p>
 <div class="contact-confidence" aria-labelledby="contact-confidence-title">
   <h3 id="contact-confidence-title">Mit gutem Gefühl buchen</h3>
   <p>Lesen Sie authentische Gästebewertungen und wählen Sie Ihre bevorzugte Buchungsplattform.</p>
-  <div class="contact-confidence-links">
+  <div class="contact-confidence-links" id="booking-platforms">
     <a href="https://www.booking.com/hotel/es/port-royale-pool-view.de.html?lang=de" target="_blank" rel="noopener">Booking.com</a>
     <span aria-hidden="true">·</span>
     <a href="https://www.airbnb.com/rooms/1578752206890521119" target="_blank" rel="noopener">Airbnb</a>
@@ -2195,6 +2195,20 @@ Port Royale Apartment 285 · Los Cristianos · Tenerife
 <a class="map" href="https://www.booking.com/hotel/es/port-royale-pool-view.de.html?lang=de" target="_blank" rel="noopener">Booking.com</a>
 <a class="airbnb-btn" href="https://www.airbnb.com/rooms/1578752206890521119" target="_blank" rel="noopener">Airbnb</a>
 </nav>
+<dialog class="booking-choice" id="booking-choice" aria-labelledby="booking-choice-title">
+  <div class="booking-choice-panel">
+    <div class="booking-choice-heading">
+      <h2 id="booking-choice-title">Buchungsplattform wählen</h2>
+      <form method="dialog">
+        <button class="booking-choice-close" type="submit" aria-label="Schließen">×</button>
+      </form>
+    </div>
+    <div class="final-booking-actions">
+      <a class="btn primary booking-btn" href="https://www.booking.com/hotel/es/port-royale-pool-view.de.html?lang=de" target="_blank" rel="noopener" autofocus>Booking.com</a>
+      <a class="btn airbnb-btn" href="https://www.airbnb.com/rooms/1578752206890521119" target="_blank" rel="noopener">Airbnb</a>
+    </div>
+  </div>
+</dialog>
 <div aria-hidden="true" aria-label="Fotogalerie" aria-modal="true" role="dialog" id="lightbox">
 <div class="lb-inner">
 <button aria-label="Schließen" class="lb-close" type="button">×</button>

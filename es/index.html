@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link as="image" href="/hero-optimized.avif" imagesrcset="/hero-mobile.avif 768w, /hero-optimized.avif 1024w" imagesizes="100vw" rel="preload" type="image/avif" fetchpriority="high">
-<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20261212-audit1"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=20261218-booking-actions"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
+<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20261212-audit1"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=booking-choice1"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
 <title>Apartamento vacacional en Los Cristianos con piscina climatizada | Port Royale 285</title>
 <meta content="Disfruta de una estancia tranquila en Port Royale 285, Los Cristianos, Tenerife. Apartamento vacacional con cocina propia y acceso directo a la piscina comunitaria climatizada." name="description">
 <meta content="index,follow,max-image-preview:large" name="robots">
@@ -1861,8 +1861,8 @@ html.reader-nav-expanded #gallery {
 
 <link rel="stylesheet" href="/assets/guide-shell.css?v=20261114-css-audit60">
 <link rel="stylesheet" href="/assets/about-guide.css?v=20261212-audit1">
-<link rel="stylesheet" href="/assets/home-enhancements.css?v=20261218-booking-actions">
-<script src="/assets/home-enhancements.js?v=20261214-integration1" defer></script>
+<link rel="stylesheet" href="/assets/home-enhancements.css?v=booking-choice1">
+<script src="/assets/home-enhancements.js?v=booking-choice1" defer></script>
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=20261101-theme24">
 <script src="/assets/analytics-consent.js?v=20261214-integration1" defer></script>
 <meta property="og:locale:alternate" content="de_DE">
@@ -1909,7 +1909,7 @@ html.reader-nav-expanded #gallery {
 <div class="brand-sub">Apartment 285</div>
 </div>
 </a>
-<nav class="navlinks" aria-label="Navegación principal"><a href="#stay">Información</a><a href="#gallery">Galería</a><a class="nav-desktop-only" href="#contact">Contacto</a><a class="nav-guide-link" href="/es/tenerife-guide.html">Tenerife Guide</a><a class="nav-booking-link" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html?lang=es" target="_blank" rel="noopener">Ver fechas</a></nav>
+<nav class="navlinks" aria-label="Navegación principal"><a href="#stay">Información</a><a href="#gallery">Galería</a><a class="nav-desktop-only" href="#contact">Contacto</a><a class="nav-guide-link" href="/es/tenerife-guide.html">Tenerife Guide</a><a class="nav-booking-link" href="#booking-platforms" data-booking-choice>Ver fechas</a></nav>
 </header>
 <main id="main-content" tabindex="-1">
 <div class="hero-scene">
@@ -1924,7 +1924,7 @@ html.reader-nav-expanded #gallery {
 <h1>Tu refugio junto a la piscina en Tenerife</h1>
 <p>Un acogedor apartamento vacacional situado en una tranquila zona residencial de Los Cristianos, en una ladera.</p>
 <div class="actions">
-<a class="btn primary booking-btn" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html?lang=es" target="_blank" rel="noopener">Consultar disponibilidad</a>
+<a class="btn primary booking-btn" href="#booking-platforms" data-booking-choice>Consultar disponibilidad</a>
 <a class="btn secondary" href="#gallery">Galería</a>
 </div>
 </div>
@@ -2097,7 +2097,7 @@ html.reader-nav-expanded #gallery {
 <div class="contact-confidence" aria-labelledby="contact-confidence-title">
   <h3 id="contact-confidence-title">Reserva con confianza</h3>
   <p>Consulta las opiniones de otros huéspedes y elige tu plataforma de reserva preferida.</p>
-  <div class="contact-confidence-links">
+  <div class="contact-confidence-links" id="booking-platforms">
     <a href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html?lang=es" target="_blank" rel="noopener">Booking.com</a>
     <span aria-hidden="true">·</span>
     <a href="https://www.airbnb.com/rooms/1578752206890521119" target="_blank" rel="noopener">Airbnb</a>
@@ -2231,6 +2231,20 @@ Port Royale Apartment 285 · Los Cristianos · Tenerife
 <a class="map" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html?lang=es" target="_blank" rel="noopener">Booking.com</a>
 <a class="airbnb-btn" href="https://www.airbnb.com/rooms/1578752206890521119" target="_blank" rel="noopener">Airbnb</a>
 </nav>
+<dialog class="booking-choice" id="booking-choice" aria-labelledby="booking-choice-title">
+  <div class="booking-choice-panel">
+    <div class="booking-choice-heading">
+      <h2 id="booking-choice-title">Elige una plataforma de reserva</h2>
+      <form method="dialog">
+        <button class="booking-choice-close" type="submit" aria-label="Cerrar">×</button>
+      </form>
+    </div>
+    <div class="final-booking-actions">
+      <a class="btn primary booking-btn" href="https://www.booking.com/hotel/es/port-royale-pool-view.es.html?lang=es" target="_blank" rel="noopener" autofocus>Booking.com</a>
+      <a class="btn airbnb-btn" href="https://www.airbnb.com/rooms/1578752206890521119" target="_blank" rel="noopener">Airbnb</a>
+    </div>
+  </div>
+</dialog>
 <div aria-hidden="true" aria-label="Galería de fotos" aria-modal="true" role="dialog" id="lightbox">
 <div class="lb-inner">
 <button aria-label="Cerrar" class="lb-close" type="button">×</button>
