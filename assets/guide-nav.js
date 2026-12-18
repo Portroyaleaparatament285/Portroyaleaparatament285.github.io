@@ -5,6 +5,23 @@
   const useHomepageMotion = document.body.classList.contains('guide-theme');
   const reappearanceDelay = useHomepageMotion ? 1000 : 220;
 
+  const aboutTitle = document.querySelector('.about-guide-page .about-copy h1');
+  if (aboutTitle) {
+    const syncAboutTitleClearance = function () {
+      const titleBounds = aboutTitle.getBoundingClientRect();
+      const titleUnderHeader = titleBounds.top < topBar.offsetHeight && titleBounds.bottom > 0;
+      document.body.classList.toggle('reader-title-under-header', titleUnderHeader);
+    };
+    syncAboutTitleClearance();
+    window.addEventListener('scroll', syncAboutTitleClearance, { passive: true });
+    window.addEventListener('resize', syncAboutTitleClearance, { passive: true });
+    if (typeof window.ResizeObserver === 'function') {
+      const observer = new window.ResizeObserver(syncAboutTitleClearance);
+      observer.observe(topBar);
+      observer.observe(aboutTitle);
+    }
+  }
+
   // Keep story text clear of the actual navigation at every width.
   if (useHomepageMotion && document.body.classList.contains('article-page')) {
     const syncStoryHeaderHeight = function () {

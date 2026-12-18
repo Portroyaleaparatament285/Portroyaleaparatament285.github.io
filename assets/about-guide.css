@@ -43,6 +43,11 @@ body.about-guide-page {
   outline-offset: 4px;
 }
 
+.about-guide-page.reader-title-under-header #readerTopBar,
+.about-guide-page.reader-title-under-header > .lang-switch {
+  visibility: hidden;
+}
+
 .about-skip-link {
   position: fixed;
   z-index: 1600;
