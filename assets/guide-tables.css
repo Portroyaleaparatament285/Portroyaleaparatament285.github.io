@@ -1,0 +1,88 @@
+.guide-table-label {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .guide-table-disclosure {
+    display: none;
+  }
+
+  .guide-theme #article-content :is(.story-table-scroll, .comparison-table-scroll, .climate-table-scroll) {
+    overflow: visible;
+    border: 0;
+    background: transparent;
+  }
+
+  .guide-theme #article-content .guide-table {
+    position: relative;
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .guide-theme #article-content .guide-table caption {
+    display: block;
+    padding: 0 0 12px;
+    color: var(--navy-deep);
+    text-align: left;
+  }
+
+  /* Keep the column headers available to assistive technology. */
+  .guide-theme #article-content .guide-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .guide-theme #article-content .guide-table :is(tbody, tfoot) {
+    display: grid;
+    gap: 12px;
+  }
+
+  .guide-theme #article-content .guide-table tfoot {
+    margin-top: 12px;
+  }
+
+  .guide-theme #article-content .guide-table :is(tbody, tfoot) tr {
+    display: block;
+    overflow-wrap: anywhere;
+    border: 1px solid var(--site-line);
+    border-radius: 12px;
+    background: var(--site-card);
+  }
+
+  .guide-theme #article-content .guide-table :is(tbody, tfoot) tr > * {
+    display: block;
+    padding: 10px 14px;
+    border: 0;
+    text-align: left !important;
+    white-space: normal;
+  }
+
+  .guide-theme #article-content .guide-table :is(tbody, tfoot) tr > * + * {
+    border-top: 1px solid var(--site-line);
+  }
+
+  .guide-theme #article-content .guide-table :is(tbody, tfoot) tr > :first-child {
+    border-radius: 11px 11px 0 0;
+    color: var(--navy-deep);
+    background: var(--site-bg);
+    font-weight: 600;
+  }
+
+  .guide-theme #article-content .guide-table-label {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--site-muted);
+    font-size: .85em;
+    font-weight: 600;
+  }
+}
+
+@media (min-width: 701px) {
+  .guide-table-disclosure:not([open]) + .story-table-scroll {
+    display: none;
+  }
+}
