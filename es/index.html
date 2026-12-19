@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link as="image" href="/hero-optimized.avif" imagesrcset="/hero-mobile.avif 768w, /hero-optimized.avif 1024w" imagesizes="100vw" rel="preload" type="image/avif" fetchpriority="high">
-<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20261212-audit1"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=booking-choice2"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
+<link rel="preload" as="style" href="/assets/guide-shell.css?v=20261114-css-audit60"><link rel="preload" as="style" href="/assets/about-guide.css?v=20261212-audit1"><link rel="preload" as="style" href="/assets/home-enhancements.css?v=hero-intro-session"><link rel="preload" as="style" href="/assets/analytics-consent.css?v=20261101-theme24">
 <title>Apartamento vacacional en Los Cristianos con piscina climatizada | Port Royale 285</title>
 <meta content="Disfruta de una estancia tranquila en Port Royale 285, Los Cristianos, Tenerife. Apartamento vacacional con cocina propia y acceso directo a la piscina comunitaria climatizada." name="description">
 <meta content="index,follow,max-image-preview:large" name="robots">
@@ -116,6 +116,21 @@
   "hasMap": "https://maps.app.goo.gl/YVBSBaEnjmebWEUT8",
   "inLanguage": "es-ES"
 }</script>
+<script>
+(function () {
+  var key = "portroyale-home-intro-seen";
+  try {
+    if (sessionStorage.getItem(key)) {
+      document.documentElement.classList.add("skip-home-intro");
+    } else {
+      sessionStorage.setItem(key, "1");
+    }
+  } catch (error) { /* Keep the intro available if storage is blocked. */ }
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted) document.documentElement.classList.add("skip-home-intro");
+  });
+}());
+</script>
 <style id="site-css">
 :root {
       --shadow: 0 18px 50px rgba(0,0,0,.10);
@@ -1861,8 +1876,8 @@ html.reader-nav-expanded #gallery {
 
 <link rel="stylesheet" href="/assets/guide-shell.css?v=20261114-css-audit60">
 <link rel="stylesheet" href="/assets/about-guide.css?v=20261212-audit1">
-<link rel="stylesheet" href="/assets/home-enhancements.css?v=booking-choice2">
-<script src="/assets/home-enhancements.js?v=booking-choice2" defer></script>
+<link rel="stylesheet" href="/assets/home-enhancements.css?v=hero-intro-session">
+<script src="/assets/home-enhancements.js?v=section-indicator" defer></script>
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=20261101-theme24">
 <script src="/assets/analytics-consent.js?v=20261214-integration1" defer></script>
 <meta property="og:locale:alternate" content="de_DE">
@@ -2460,7 +2475,7 @@ Port Royale Apartment 285 · Los Cristianos · Tenerife
   });
 
   document.addEventListener('DOMContentLoaded', function () {
-    if (!topTarget) finishIntro();
+    if (!topTarget || document.documentElement.classList.contains('skip-home-intro')) finishIntro();
     wakeBars();
   });
   window.addEventListener('load', function () {

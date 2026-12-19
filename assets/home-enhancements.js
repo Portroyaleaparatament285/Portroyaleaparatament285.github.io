@@ -21,32 +21,50 @@
       window.addEventListener("resize", syncMenuOrder, { passive: true });
     }
   }
-  var sectionLinks = Array.from(document.querySelectorAll("#readerTopBar .navlinks a[href^='#']:not([data-booking-choice])"));
-  var menuSections = sectionLinks.map(function (link) {
-    return { link: link, section: document.getElementById(link.hash.slice(1)) };
-  }).filter(function (entry) { return entry.section; });
-
-  if (topBar && menuSections.length) {
+  if (mainNavigation) {
+    var menuSections = [
+      ["a[href='#gallery']", "#gallery"],
+      ["a[href='#stay']", "#stay"],
+      ["a[href='#contact']", "#contact"],
+      [".nav-guide-link", ".guide-home"],
+    ].map(function (selectors) {
+      return { link: mainNavigation.querySelector(selectors[0]), section: document.querySelector(selectors[1]) };
+    }).filter(function (entry) { return entry.link && entry.section; });
+    var bookingLink = mainNavigation.querySelector(".nav-booking-link");
+    var bookingCard = document.querySelector(".final-booking-cta");
+    var footer = document.querySelector(".wrap > footer");
+    var menuLinks = menuSections.map(function (entry) { return entry.link; });
+    if (bookingLink) menuLinks.push(bookingLink);
     var menuFrame = false;
     function updateMenuSection() {
       menuFrame = false;
-      // The full-screen opening precedes every section: no layout read is needed at the top.
-      var activeSections = [];
+      var activeLink;
       if (window.scrollY > 20) {
-        var probe = topBar.offsetHeight + 80;
-        activeSections = menuSections.map(function (entry) {
+        var headerHeight = topBar.offsetHeight;
+        var probe = headerHeight + 80;
+        var activeSection = menuSections.find(function (entry) {
           var bounds = entry.section.getBoundingClientRect();
           return bounds.top <= probe && bounds.bottom > probe;
         });
+        activeLink = activeSection && activeSection.link;
+        if (bookingLink && bookingCard && footer) {
+          // On mobile the fixed booking buttons replace the closing card.
+          var bookingBounds = (bookingCard.offsetHeight ? bookingCard : footer).getBoundingClientRect();
+          var atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+          if (bookingBounds.bottom > headerHeight && bookingBounds.top < window.innerHeight &&
+              (bookingBounds.top <= Math.max(probe, window.innerHeight / 2) || atPageEnd)) {
+            activeLink = bookingLink;
+          }
+        }
       }
       // Finish all geometry reads before changing attributes that can invalidate styles.
-      menuSections.forEach(function (entry, index) {
-        if (activeSections[index]) {
-          if (entry.link.getAttribute("aria-current") !== "location") {
-            entry.link.setAttribute("aria-current", "location");
+      menuLinks.forEach(function (link) {
+        if (link === activeLink) {
+          if (link.getAttribute("aria-current") !== "location") {
+            link.setAttribute("aria-current", "location");
           }
-        } else if (entry.link.hasAttribute("aria-current")) {
-          entry.link.removeAttribute("aria-current");
+        } else if (link.hasAttribute("aria-current")) {
+          link.removeAttribute("aria-current");
         }
       });
     }

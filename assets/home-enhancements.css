@@ -108,12 +108,34 @@
 
 /* Keep the complete first screen visible for visitors who reduce motion. */
 @media (prefers-reduced-motion: reduce) {
-  .hero .pill, .hero h1, .hero .actions,
+  .hero .pill, .hero h1, .home-page .hero .hero-content > p, .hero .actions,
   #readerTopBar, .lang-switch.lang-intro-pending {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;
   }
+}
+
+:where(html.skip-home-intro) .hero .pill,
+:where(html.skip-home-intro) .hero h1,
+:where(html.skip-home-intro) .home-page .hero .hero-content > p,
+:where(html.skip-home-intro) .hero .actions,
+:where(html.skip-home-intro) .mobile-booking-license,
+:where(html.skip-home-intro) .home-page .hero-scene > .trust-strip,
+:where(html.skip-home-intro) #readerTopBar,
+:where(html.skip-home-intro) .lang-switch.lang-intro-pending {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+:where(html.skip-home-intro) .home-page .hero-scene > .trust-strip { visibility: visible !important; }
+:where(html.skip-home-intro) .hero img {
+  animation: none !important;
+  transform: scale(1.04);
+}
+:where(html.skip-home-intro) .home-page .hero .eyebrow::before,
+:where(html.skip-home-intro) .home-page .hero .eyebrow::after {
+  animation: none !important;
 }
 
 /* Homepage palette: the established navy and two distinct gold roles. */
@@ -192,6 +214,13 @@ body {
   font-size: 18px;
   font-weight: 400;
   line-height: 1.65 !important;
+}
+@media (min-width: 1021px) and (prefers-reduced-motion: no-preference) {
+  .home-page .hero .hero-content > p {
+    opacity: 0;
+    transform: translateY(12px);
+    animation: titleFade .9s cubic-bezier(.22, 1, .36, 1) 2.45s forwards;
+  }
 }
 @media (max-width: 640px) {
   .home-page .hero::after {
