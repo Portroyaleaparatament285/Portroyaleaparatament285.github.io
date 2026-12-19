@@ -219,7 +219,7 @@ body {
   .home-page .hero .hero-content > p {
     opacity: 0;
     transform: translateY(12px);
-    animation: titleFade .9s cubic-bezier(.22, 1, .36, 1) 2.45s forwards;
+    animation: titleFade .9s cubic-bezier(.22, 1, .36, 1) 2.1s forwards;
   }
 }
 @media (max-width: 640px) {
